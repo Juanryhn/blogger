@@ -1,0 +1,11 @@
+{
+  // 1. Run Prettier first for formatting
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  
+  // 2. Run ESLint's autofix command afterwards for quality rules
+  "eslint.workingDirectories": [ { "mode": "auto" } ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
+}
